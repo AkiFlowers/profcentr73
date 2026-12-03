@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ремонт бытовой техники на дому в Ульяновске | ПрофЦентрСервис73</title>
+<meta name="description" content="Частный мастер: ремонт холодильников, стиральных и посудомоечных машин, духовых шкафов, водонагревателей в Ульяновске. Выезд ежедневно 08:00–20:00.">
+<style>
+:root{--bg:#f3f6fb;--card:#ffffff;--line:#dbe3ee;--blue:#1d6fe0;--green:#15803d;--text:#0b2545;--muted:#52627a;--navy:#0b2545;--orange:#ff8a1f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{background:var(--bg);color:var(--text);font:18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+h2{font-size:clamp(26px,4vw,38px);line-height:1.2;margin-bottom:12px}
+.lead{color:var(--muted);max-width:680px;margin-bottom:36px}
+.btn{display:inline-block;padding:14px 26px;border-radius:10px;border:2px solid transparent;font-weight:600;font-size:17px;line-height:1.2;font-family:inherit;text-decoration:none;cursor:pointer;text-align:center;transition:transform .25s ease,box-shadow .25s ease,filter .25s ease,background .25s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(11,37,69,.22);filter:brightness(1.06)}.btn:active{transform:none;box-shadow:none}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-cta{background:var(--orange);color:#1a1205}
+.btn-line{border-color:var(--line);color:var(--text);background:transparent}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px;box-shadow:0 1px 3px rgba(11,37,69,.06);transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(11,37,69,.97);color:#fff;backdrop-filter:blur(8px);box-shadow:0 2px 14px rgba(11,37,69,.25)}
+.bar{display:flex;align-items:center;gap:20px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.5px;text-decoration:none;white-space:nowrap}
+.logo svg{width:34px;height:34px}
+nav{display:flex;gap:20px;margin-left:auto}
+nav a{text-decoration:none;color:#c5d3e8;font-size:16px;transition:color .25s}
+nav a:hover{color:#ffb25e}
+.phones{background:#071a33;font-size:15px}.phones .wrap{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:4px 28px;padding-top:7px;padding-bottom:7px}.phones a{font-weight:700;text-decoration:none;color:#fff;white-space:nowrap;transition:color .25s}.phones a:hover{color:#ffb25e}
+.bar .btn{padding:10px 18px;font-size:15px}
+/* hero */
+.hero{padding:80px 0 72px;background:linear-gradient(160deg,#0b2545 0%,#12335f 60%,#1d4f91 100%);color:#fff}.hero .btn-blue{background:#fff;color:var(--navy)}
+.status{display:inline-block;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 18px;font-size:15px;color:#9ff0c4;margin-bottom:24px}.status::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#34d399;margin-right:10px;animation:pulse 2.2s infinite}
+h1{font-size:clamp(32px,5.4vw,56px);line-height:1.12;max-width:900px;margin-bottom:22px}
+.hero p{font-size:clamp(18px,2.2vw,21px);color:#c5d3e8;max-width:760px;margin-bottom:34px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+/* services */
+.price{color:var(--green);font-weight:800;font-size:22px;margin-top:14px}
+.card h3{font-size:21px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:17px}
+/* reviews */
+.rating{display:flex;align-items:center;gap:24px;flex-wrap:wrap;margin-bottom:24px}
+.big{font-size:64px;font-weight:800;color:var(--blue);line-height:1}
+.stars{color:#fbbf24;letter-spacing:3px}
+.rev{cursor:pointer}
+.rev:hover{border-color:var(--blue)}
+.rev .meta{font-size:14px;color:var(--green);margin:4px 0 10px}
+.rev .txt{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.hint{font-size:13px;color:var(--muted);margin-top:10px}
+/* calc */
+.calc{display:grid;gap:20px;grid-template-columns:1fr 1fr}
+label{display:block;font-weight:600;margin-bottom:6px}
+select,input,textarea{width:100%;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:14px;font:inherit}
+.field{margin-bottom:16px}
+.result{background:var(--bg);border:1px dashed var(--line);border-radius:12px;padding:20px;min-height:100%}
+.result b.p{color:var(--green);font-size:28px;display:block;margin:6px 0 14px}
+.note{font-size:14px;color:var(--muted)}
+/* contacts */
+.contacts{display:grid;gap:20px;grid-template-columns:1fr 1.2fr}
+.ph{display:block;font-size:22px;font-weight:700;text-decoration:none;margin:6px 0}
+.ph:hover{color:var(--blue)}
+.chk{display:flex;gap:12px;align-items:flex-start;font-weight:400;font-size:16px}
+.chk input{width:24px;height:24px;margin-top:3px;flex:none}
+.chk button{background:none;border:0;color:var(--blue);text-decoration:underline;font:inherit;cursor:pointer}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.msg{margin-top:14px;font-size:16px;min-height:24px}
+.msg.err{color:#dc2626}.msg.ok{color:var(--green)}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:15px}
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(2,6,23,.8);display:flex;visibility:hidden;opacity:0;transition:opacity .3s ease,visibility .3s;align-items:center;justify-content:center;padding:20px;z-index:100}
+.modal.open{visibility:visible;opacity:1}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;max-width:640px;max-height:88vh;overflow:auto;padding:28px;position:relative;transform:translateY(18px) scale(.97);transition:transform .35s cubic-bezier(.2,.7,.2,1)}.modal.open .box{transform:none}
+.box h3{margin-bottom:12px;font-size:22px}
+.box p{margin-bottom:10px;font-size:16px}
+.x{position:absolute;top:10px;right:14px;background:none;border:0;color:var(--muted);font-size:32px;cursor:pointer;line-height:1}
+@media(max-width:900px){nav{display:none}.bar{justify-content:space-between}.bar .btn{margin-left:auto}.calc,.contacts{grid-template-columns:1fr}}
+@media(max-width:560px){body{font-size:17px}section{padding:52px 0}.phones .wrap{justify-content:center;gap:4px 16px;font-size:14px}.logo{font-size:15px}.cta .btn,.btns .btn{width:100%}.grid{grid-template-columns:1fr}}
+@media(max-width:420px){.bar .btn{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.rv{opacity:1!important}}
+#reviews,#why{background:#e8eef7}
+.grid>.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(11,37,69,.13);border-color:#b9c9de}
+.rh{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.av{width:44px;height:44px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:700;flex:none}
+.sub{font-size:14px;color:var(--muted)}
+.rv{opacity:0}
+.rv.in{opacity:1;animation:rise .75s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:var(--d,0s)}
+#res.pop{animation:rise .45s cubic-bezier(.2,.7,.2,1) backwards}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(52,211,153,.6)}70%{box-shadow:0 0 0 10px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="phones"><div class="wrap"><a href="tel:+79374550619">+7 (937) 455-06-19</a><a href="tel:+79374550817">+7 (937) 455-08-17</a><a href="tel:+79278243945">+7 (927) 824-39-45</a></div></div>
+ <div class="wrap bar">
+  <a class="logo" href="#top" aria-label="ПрофЦентрСервис 73">
+   <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#ff8a1f"/><path d="M12 28l9-9m0 0a5 5 0 1 1 5-5l-3 1-2-2 1-3a5 5 0 0 0-5 9z" fill="none" stroke="#0b2545" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+   ПРОФЦЕНТРСЕРВИС 73
+  </a>
+  <nav aria-label="Меню">
+   <a href="#services">Услуги и цены</a><a href="#reviews">Фото работ</a><a href="#calc">Диагностика</a><a href="#why">Преимущества</a><a href="#contacts">Контакты</a>
+  </nav>
+  <a class="btn btn-cta" href="#contacts">Вызвать мастера</a>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap">
+  <div class="status">Выезд по всему Ульяновску • Ежедневно 08:00–20:00 • Рейтинг 5.0</div>
+  <h1>Ремонт и подключение бытовой техники на дому в Ульяновске без посредников</h1>
+  <p>Частный мастер: ремонт холодильников, стиральных машин, посудомоек, духовых шкафов и водонагревателей в день обращения. Оригинальные запчасти и честная гарантия на работу</p>
+  <div class="cta">
+   <a class="btn btn-blue" href="#calc">Рассчитать стоимость</a>
+   <a class="btn btn-cta" href="#contacts">Вызвать мастера на дом</a>
+  </div>
+ </div>
+</section>
+
+<section id="services">
+ <div class="wrap">
+  <h2>Услуги и ориентировочные цены</h2>
+  <p class="lead">Точную стоимость мастер называет после диагностики, до начала работы.</p>
+  <div class="grid">
+   <div class="card"><h3>Ремонт холодильников</h3><p>Устранение утечки фреона, замена компрессора, термостата, датчиков и ремонт модулей управления.</p><div class="price">от 1 000 ₽</div></div>
+   <div class="card"><h3>Ремонт стиральных машин</h3><p>Замена ТЭНа, помпы, подшипников, щёток двигателя, УБЛ и ремонт электроники.</p><div class="price">от 900 ₽</div></div>
+   <div class="card"><h3>Ремонт посудомоечных машин</h3><p>Устранение протечек, замена циркуляционного насоса, клапанов и датчиков.</p><div class="price">от 1 000 ₽</div></div>
+   <div class="card"><h3>Ремонт духовых шкафов и варочных панелей</h3><p>Замена нагревательных элементов, переключателей и силовых плат.</p><div class="price">от 1 000 ₽</div></div>
+   <div class="card"><h3>Ремонт водонагревателей</h3><p>Чистка от накипи, замена ТЭНа, анода и терморегулятора.</p><div class="price">от 900 ₽</div></div>
+   <div class="card"><h3>Подключение и установка бытовой техники</h3><p>Профессиональное подключение стиральных и посудомоечных машин, плит и духовок по уровню и с проверкой герметичности.</p><div class="price">от 800 ₽</div></div>
+  </div>
+ </div>
+</section>
+
+<section id="reviews">
+ <div class="wrap">
+  <h2>Отзывы клиентов из 2ГИС (рейтинг 5.0)</h2>
+  <div class="rating">
+   <div class="big">5.0</div>
+   <div><div class="stars" style="font-size:26px" aria-label="5 звёзд из 5">★★★★★</div><div>на основе 12 оценок в 2ГИС</div></div>
+  </div>
+  <div class="grid" id="revGrid">
+   <article class="card rev" tabindex="0" role="button" data-cut="1"><div class="rh"><div class="av">ЕФ</div><div><b class="name">Елена Федорина</b><div class="sub">1 отзыв</div></div></div><div class="meta">24 ноября 2026 • Отзыв с 2ГИС</div><div class="stars" aria-label="5 звёзд из 5">★★★★★</div><p class="txt">Хотелось сказать огромное спасибо мастеру Бочкареву Олегу за прекрасную работу Очень грамотный подход объяснил быстро устрани…</p><div class="hint">Нажмите, чтобы увеличить</div></article>
+   <article class="card rev" tabindex="0" role="button"><div class="rh"><div class="av">СС</div><div><b class="name">Сергей Сушко</b><div class="sub">1 отзыв</div></div></div><div class="meta">7 ноября 2026 • Отзыв с 2ГИС</div><div class="stars" aria-label="5 звёзд из 5">★★★★★</div><p class="txt">Вызвал мастера сразу договорились по времени. Приехал без опозданий и сделал ремонт быстро. Всем рекомендую мастер ответственный и гарантию свою дает.</p><div class="hint">Нажмите, чтобы увеличить</div></article>
+   <article class="card rev" tabindex="0" role="button"><div class="rh"><div class="av">АП</div><div><b class="name">Алексей Пышков</b><div class="sub">2 отзыва</div></div></div><div class="meta">6 ноября 2026 • Отзыв с 2ГИС</div><div class="stars" aria-label="5 звёзд из 5">★★★★★</div><p class="txt">Благодарю мастера Олега, за оперативный и быстрый и главное, качественный ремонт - стиральной машины.</p><div class="hint">Нажмите, чтобы увеличить</div></article>
+  </div>
+  <p style="margin-top:24px"><a id="gisLink" class="btn btn-line" target="_blank" rel="noopener" href="https://2gis.ru/ulyanovsk/search/%D0%A0%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D1%85%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2/firm/70000001035509584/tab/reviews?m=48.397443%2C54.326057%2F13.58">Читать все отзывы в 2ГИС</a></p>
+ </div>
+</section>
+
+<section id="calc">
+ <div class="wrap">
+  <h2>Быстрый подбор и расчёт</h2>
+  <p class="lead">Выберите технику и симптом, получите вероятную причину и ориентир по цене. Это предварительная оценка, а не диагноз.</p>
+  <div class="calc card">
+   <div>
+    <div class="field"><label for="tech">Тип техники</label>
+     <select id="tech"><option>Холодильник</option><option>Стиральная машина</option><option>Посудомойка</option><option>Духовой шкаф</option><option>Водонагреватель</option></select></div>
+    <div class="field"><label for="sym">Что случилось</label>
+     <select id="sym"><option>Не включается</option><option>Не греет или не морозит</option><option>Течёт вода</option><option>Шумит или вибрирует</option><option>Ошибка на дисплее</option></select></div>
+    <button class="btn btn-blue" id="calcBtn" type="button">Рассчитать</button>
+   </div>
+   <div class="result" aria-live="polite" id="res"><span class="note">Выберите параметры и нажмите «Рассчитать».</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="why">
+ <div class="wrap">
+  <h2>Почему обращаются напрямую к частному мастеру</h2>
+  <div class="grid" style="margin-top:28px">
+   <div class="card"><h3>Без посредников и диспетчеров</h3><p>Цены ниже, чем в фирмах: вы не платите за офис и колл-центр.</p></div>
+   <div class="card"><h3>Выезд в день обращения</h3><p>По всему Ульяновску, ежедневно с 08:00 до 20:00.</p></div>
+   <div class="card"><h3>Ремонт за один визит</h3><p>Большинство поломок устраняется сразу, при наличии нужной запчасти.</p></div>
+   <div class="card"><h3>Гарантия</h3><p>На выполненные работы и установленные запчасти.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="contacts">
+ <div class="wrap">
+  <h2>Контакты и вызов мастера</h2>
+  <div class="contacts" style="margin-top:28px">
+   <div class="card">
+    <p class="note">Город</p><p><b>Весь Ульяновск</b></p>
+    <p class="note" style="margin-top:12px">График работы</p><p><b>08:00–20:00 ежедневно</b></p>
+    <p class="note" style="margin-top:12px">Телефоны</p>
+    <a class="ph" href="tel:+79374550619">+7 (937) 455-06-19</a>
+    <a class="ph" href="tel:+79374550817">+7 (937) 455-08-17</a>
+    <a class="ph" href="tel:+79278243945">+7 (927) 824-39-45</a>
+    <p class="note" style="margin-top:12px">ВКонтакте</p>
+    <p><a href="https://vk.ru/club67064147" target="_blank" rel="noopener" style="color:var(--blue)">Группа ВКонтакте</a></p>
+   </div>
+   <div class="card">
+    <form id="form" novalidate>
+     <div class="field"><label for="name">Ваше имя</label><input id="name" autocomplete="name"></div>
+     <div class="field"><label for="issue">Какая техника и что случилось</label><textarea id="issue" rows="3"></textarea></div>
+     <div class="field"><label for="phone">Телефон для связи</label><input id="phone" type="tel" autocomplete="tel" placeholder="+7"></div>
+     <label class="chk"><input type="checkbox" id="agree"><span>Согласен с <button type="button" id="polBtn">Политикой конфиденциальности</button></span></label>
+     <div class="btns">
+      <button class="btn btn-cta" type="button" data-send="vk">Написать в группу ВКонтакте</button>
+     </div>
+     <div class="msg" id="msg" role="status"></div>
+    </form>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap">© ПрофЦентрСервис73, сервис частного мастера, г. Ульяновск. Цены ориентировочные, итоговая стоимость определяется после диагностики.</div></footer>
+
+<div class="modal" id="polModal" role="dialog" aria-modal="true" aria-label="Политика конфиденциальности"><div class="box">
+ <button class="x" data-close aria-label="Закрыть">×</button>
+ <h3>Политика конфиденциальности</h3>
+ <p><b>1. Оператор.</b> Оператор: ПрофЦентрСервис73, сервис частного мастера по ремонту бытовой техники (г. Ульяновск). <!-- Реквизиты ИП/самозанятого добавляются при передаче сайта владельцу: ФИО и ИНН. --></p>
+ <p><b>2. Какие данные.</b> Имя, номер телефона и описание неисправности, которые вы указываете в форме.</p>
+ <p><b>3. Цель.</b> Связаться с вами, согласовать визит мастера и выполнить ремонт.</p>
+ <p><b>4. Правовое основание.</b> Ваше согласие (ст. 6 Федерального закона № 152-ФЗ «О персональных данных»).</p>
+ <p><b>5. Действия с данными.</b> Сбор, запись, хранение, использование и удаление. Данные не передаются третьим лицам, кроме случаев, предусмотренных законом. Заявка отправляется через ВКонтакте, который обрабатывает сообщения по собственным правилам.</p>
+ <p><b>6. Срок хранения.</b> До достижения цели обработки или до отзыва согласия.</p>
+ <p><b>7. Ваши права.</b> Вы можете запросить уточнение, блокирование или удаление данных, а также отозвать согласие, позвонив по телефонам, указанным на сайте.</p>
+ <p><b>8. Хранение.</b> Персональные данные граждан РФ хранятся с использованием баз данных на территории РФ.</p>
+</div></div>
+
+<div class="modal" id="revModal" role="dialog" aria-modal="true" aria-label="Отзыв"><div class="box" id="revBox"></div></div>
+
+<script>
+// ===== НАСТРОЙКИ: впишите свои реальные ссылки =====
+var VK_URL = "https://vk.me/club67064147";
+// ===================================================
+var $ = function(id){return document.getElementById(id)};
+
+var DB = {
+ "Холодильник":{
+  "Не включается":["Реле пуска, терморегулятор или плата управления","от 1 000 ₽"],
+  "Не греет или не морозит":["Утечка фреона, неисправный компрессор или датчик","от 1 500 ₽"],
+  "Течёт вода":["Засор дренажа, неисправен клапан или оттайка","от 1 000 ₽"],
+  "Шумит или вибрирует":["Износ вентилятора или крепления компрессора","от 1 000 ₽"],
+  "Ошибка на дисплее":["Датчик температуры или модуль управления","от 1 200 ₽"]},
+ "Стиральная машина":{
+  "Не включается":["УБЛ, кнопка питания, сетевой фильтр или плата","от 900 ₽"],
+  "Не греет или не морозит":["Перегорел ТЭН или вышел из строя датчик температуры","от 1 200 ₽"],
+  "Течёт вода":["Патрубок, манжета люка, помпа или сальник бака","от 900 ₽"],
+  "Шумит или вибрирует":["Износ подшипников, амортизаторов или щёток двигателя","от 1 500 ₽"],
+  "Ошибка на дисплее":["Зависит от кода: помпа, датчик уровня, мотор или плата","от 900 ₽"]},
+ "Посудомойка":{
+  "Не включается":["Замок двери, сетевая плата или предохранитель","от 1 000 ₽"],
+  "Не греет или не морозит":["Неисправен ТЭН проточного нагревателя или датчик","от 1 300 ₽"],
+  "Течёт вода":["Уплотнитель двери, шланги, насос или клапан","от 1 000 ₽"],
+  "Шумит или вибрирует":["Износ циркуляционного насоса или разбрызгивателей","от 1 300 ₽"],
+  "Ошибка на дисплее":["Датчик, клапан набора воды или модуль управления","от 1 000 ₽"]},
+ "Духовой шкаф":{
+  "Не включается":["Силовая плата, переключатель или проводка","от 1 000 ₽"],
+  "Не греет или не морозит":["Перегорел нагревательный элемент или термодатчик","от 1 200 ₽"],
+  "Течёт вода":["Для духового шкафа нетипично, нужна диагностика на месте","от 1 000 ₽"],
+  "Шумит или вибрирует":["Вентилятор конвекции или охлаждения","от 1 000 ₽"],
+  "Ошибка на дисплее":["Термодатчик, программатор или плата","от 1 200 ₽"]},
+ "Водонагреватель":{
+  "Не включается":["Термостат, термовыключатель или проводка","от 900 ₽"],
+  "Не греет или не морозит":["Накипь на ТЭНе, неисправен ТЭН или терморегулятор","от 1 000 ₽"],
+  "Течёт вода":["Износ фланца, прокладки или коррозия бака","от 900 ₽"],
+  "Шумит или вибрирует":["Накипь на ТЭНе (характерное шипение и треск)","от 900 ₽"],
+  "Ошибка на дисплее":["Датчик температуры или управляющая плата","от 1 000 ₽"]}
+};
+var chosen = null;
+$("calcBtn").onclick = function(){
+ var t=$("tech").value, s=$("sym").value, r=DB[t][s];
+ chosen = t+": "+s.toLowerCase();
+ $("res").innerHTML = "<div class='note'>"+t+": "+s.toLowerCase()+"</div>"+
+  "<p style='margin-top:8px'><b>Вероятная причина:</b> "+r[0]+"</p>"+
+  "<b class='p'>"+r[1]+"</b>"+
+  "<p class='note' style='margin-bottom:14px'>Это предположение по симптому. Точную причину и цену мастер назовёт после диагностики.</p>"+
+  "<button class='btn btn-cta' type='button' id='passBtn'>Передать данные мастеру</button>";
+ var rs=$("res");rs.classList.remove("pop");void rs.offsetWidth;rs.classList.add("pop");
+ $("passBtn").onclick = function(){
+  $("issue").value = chosen;
+  $("contacts").scrollIntoView();
+  $("name").focus({preventScroll:true});
+ };
+};
+
+// modals
+function openM(m){m.classList.add("open")}
+function closeM(m){m.classList.remove("open")}
+$("polBtn").onclick=function(){openM($("polModal"))};
+document.querySelectorAll(".modal").forEach(function(m){
+ m.addEventListener("click",function(e){if(e.target===m||e.target.hasAttribute("data-close"))closeM(m)});
+});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll(".modal").forEach(closeM)});
+
+// review zoom
+document.querySelectorAll(".rev").forEach(function(c){
+ function show(){
+  var b=$("revBox");
+  b.innerHTML="<button class='x' data-close aria-label='Закрыть'>×</button>"+
+   "<h3>"+c.querySelector(".name").textContent+"</h3>"+
+   "<div class='meta' style='color:var(--green);font-size:14px'>"+c.querySelector(".meta").textContent+"</div>"+
+   "<div class='stars' style='margin:6px 0 12px'>★★★★★</div><p>"+c.querySelector(".txt").textContent+"</p>"+(c.dataset.cut?"<p><a href='"+$("gisLink").href+"' target='_blank' rel='noopener' style='color:var(--blue)'>Читать целиком в 2ГИС</a></p>":"");
+  openM($("revModal"));
+ }
+ c.onclick=show;
+ c.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();show()}};
+});
+
+// form
+function copyText(t){
+ if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t);
+ return new Promise(function(res,rej){
+  var a=document.createElement("textarea");a.value=t;a.style.position="fixed";a.style.opacity="0";
+  document.body.appendChild(a);a.select();
+  try{document.execCommand("copy")?res():rej()}catch(e){rej()}
+  document.body.removeChild(a);
+ });
+}
+document.querySelectorAll("[data-send]").forEach(function(btn){
+ btn.onclick=function(){
+  var m=$("msg"),n=$("name").value.trim(),i=$("issue").value.trim(),p=$("phone").value.trim();
+  m.className="msg";
+  if(!n||!i||p.replace(/\D/g,"").length<10){m.className="msg err";m.textContent="Заполните имя, описание поломки и телефон (не менее 10 цифр).";return}
+  if(!$("agree").checked){m.className="msg err";m.textContent="Подтвердите согласие с Политикой конфиденциальности.";return}
+  var txt="Заявка на ремонт\nИмя: "+n+"\nТехника и поломка: "+i+"\nТелефон: "+p;
+  var url=VK_URL;
+  var go=function(ok){
+   m.className="msg ok";
+   m.textContent=ok?"Текст заявки скопирован. Вставьте его в открывшийся чат и отправьте.":"Не удалось скопировать автоматически. Откройте чат и напишите заявку вручную или позвоните.";
+   window.open(url,"_blank","noopener");
+  };
+  copyText(txt).then(function(){go(true)},function(){go(false)});
+ };
+});
+
+// плавное появление блоков при прокрутке
+(function(){
+ var items=[];
+ function mark(el,d){el.classList.add("rv");el.style.setProperty("--d",d+"s");items.push(el)}
+ document.querySelectorAll(".status,h1,.hero p,.cta").forEach(function(el,i){mark(el,i*0.12)});
+ document.querySelectorAll("section:not(.hero) h2,.lead,.rating,.calc").forEach(function(el){mark(el,0)});
+ document.querySelectorAll(".grid,.contacts").forEach(function(g){Array.prototype.forEach.call(g.children,function(el,i){mark(el,i*0.09)})});
+ function show(el){el.classList.add("in")}
+ if("IntersectionObserver" in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){show(e.target);io.unobserve(e.target)}})},{threshold:.12,rootMargin:"0px 0px -40px 0px"});
+  items.forEach(function(el){io.observe(el)});
+ }else{items.forEach(show)}
+})();
+</script>
+</body>
+</html>
